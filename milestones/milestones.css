@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  background: #fff;
+  font-family: 'Rubik', 'Inter', Arial, sans-serif;
+}
+
+#milestones-root {
+  position: relative;
+  width: 1280px;
+  height: 832px;
+  margin: 0 auto;
+  background: #fff;
+}
+
+/* Add more styles for the design below. */
